@@ -2,3 +2,4 @@ _working/
 .DS_Store
 Thumbs.db
 *.tmp
+opencode.json
